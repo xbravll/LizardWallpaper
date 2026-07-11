@@ -1,0 +1,3 @@
+C:/LizardWallpaper/build/CMakeFiles/LizardWallpaper.dir
+C:/LizardWallpaper/build/CMakeFiles/edit_cache.dir
+C:/LizardWallpaper/build/CMakeFiles/rebuild_cache.dir
